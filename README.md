@@ -2,10 +2,9 @@
 
 ## 1. Abstract
 
-This artifact focuses on two central claims of our Systematization of Knowledge (see "Contributions" in Section 1 and Sections 6.2–7 of the paper):
+This artifact focuses on two central claims of our Systematization of Knowledge:
 
-* **Cross-stage interaction and privacy risk:** When downstream machine unlearning is applied to a model trained on unlearnability-protected data, target utility/accuracy may drop while privacy risks—such as membership inference attack (MIA) recall—can remain elevated or increase relative to retraining baselines.
-
+* **Cross-stage interaction and privacy risk:** Downstream unlearning can introduce additional risks when applied to up-stream unlearnability-protected data. It may partially reverse the intended dememorization induced by unlearnability, with the unlearned model exhibiting increased capability on data whose learning was previously suppressed, while also leaving privacy risk unresolved or even exacerbating it. 
 * **Shallow dememorization:** Upstream unlearnability protection can leave target capability locally recoverable under bounded weight perturbations, and applying certain unlearning methods (e.g., Gradient Ascent) can still leave the resulting model in a shallow dememorization state (with recoverable clean accuracy under recovery attacks and non-trivial certified upper bounds).
 
 We provide scripts and instructions to reproduce a representative end-to-end workflow on CIFAR-10 with ResNet-18 using sample-wise Unlearnable Examples (`UE-s`) and representative unlearning/evaluation pipelines.
@@ -132,7 +131,7 @@ cd ..
    
    ```
 
-2. **Certified bound computation:** In `Unlearn-public` with `unlearn_env` active, run:
+2. **Bound computation:** In `Unlearn-public` with `unlearn_env` active, run:
 
    ```
    cd ../Unlearn-public
