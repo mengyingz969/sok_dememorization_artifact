@@ -140,5 +140,5 @@ cd ..
    
    ```
 
-* **Expected Results:** For shallow unlearning cases such as GA, recovery attacks can restore clean target accuracy above $0\%$ (from $0\%$ post-unlearning), and the certification script outputs positive upper bounds ($> 0$) on target accuracy, demonstrating that unlearning does not always achieve deep dememorization.
+* **Expected Results:** For shallow unlearning cases such as GA, recovery attacks can restore clean target accuracy above $0\%$ (from $0\%$ post-unlearning), and the certification script outputs positive upper bounds ($> 0$) on target accuracy, demonstrating that unlearning does not necessarily deepen the dememorization of shallow unlearnability, as the resulting depth remains method-dependent.
 
